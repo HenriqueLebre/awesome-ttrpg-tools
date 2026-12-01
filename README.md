@@ -95,6 +95,7 @@ Contributions welcome! Please read the [contribution guidelines](CONTRIBUTING.md
 - [Google "roll dice"](https://www.google.com/search?q=roll+dice) — Google has a built-in dice roller.
 - [Dice Maiden](https://top.gg/bot/377701948882935809) — Discord dice bot.
 - [Avrae](https://avrae.io) — Discord bot for D&D with dice, character sheets, and initiative.
+- [DICE LINKED](https://dicelinked.com) — Free multiplayer dice roller: share a link or QR code and everyone in the room sees the same roll at the same moment.
 - [RPG Dice Roller](https://dice.run) — Simple web-based dice roller.
 
 ## 🤖 AI Tools
