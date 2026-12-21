@@ -57,6 +57,7 @@ Contributions welcome! Please read the [contribution guidelines](CONTRIBUTING.md
 - [Campfire](https://campfirewriting.com) — Worldbuilding and writing tool with relationship maps.
 - [LegendKeeper](https://legendkeeper.com) — Wiki-style worldbuilding with an interactive atlas.
 - [Notion](https://notion.so) — Not RPG-specific, but many GMs use it for campaign wikis.
+- [Quarry](https://thestoryshack.com/writer/) — Link campaign locations on a map to notes about the people and factions there.
 - [kanka.io](https://kanka.io) — Free, community-driven worldbuilding and campaign management.
 
 ## 💻 Virtual Tabletop (VTT)
