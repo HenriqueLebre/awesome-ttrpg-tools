@@ -56,6 +56,7 @@ Contributions welcome! Please read the [contribution guidelines](CONTRIBUTING.md
 - [World Anvil](https://worldanvil.com) — Full worldbuilding platform with wikis, timelines, and maps.
 - [Campfire](https://campfirewriting.com) — Worldbuilding and writing tool with relationship maps.
 - [LegendKeeper](https://legendkeeper.com) — Wiki-style worldbuilding with an interactive atlas.
+- [Make a Crest](https://makeacrest.com/fantasy-coat-of-arms-maker) — Design house sigils and faction emblems for non-commercial campaigns and export them as transparent PNGs.
 - [Notion](https://notion.so) — Not RPG-specific, but many GMs use it for campaign wikis.
 - [kanka.io](https://kanka.io) — Free, community-driven worldbuilding and campaign management.
 
