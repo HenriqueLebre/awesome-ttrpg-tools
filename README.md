@@ -89,6 +89,7 @@ Contributions welcome! Please read the [contribution guidelines](CONTRIBUTING.md
 - [Donjon Name Generator](https://donjon.bin.sh/fantasy/name/) — Quick fantasy name generator with multiple styles.
 - [ChatGPT / Ollama](https://ollama.ai) — Use local AI to generate names, backstories, and lore on the fly.
 - [NPC Name Generator](https://github.com/HenriqueLebre/npc-name-generator) — AI-powered NPC generator with backstories (shameless plug 🎲).
+- [Tabaxi Name Generator](https://dndnamesgen.com/tabaxi-name-generator.html) — Pair a full Tabaxi name with one of three nicknames and copy both for your character sheet.
 
 ## 🎲 Dice Rollers
 
