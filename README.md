@@ -50,6 +50,7 @@ Contributions welcome! Please read the [contribution guidelines](CONTRIBUTING.md
 - [Owlbear Rodeo](https://owlbear.rodeo) — Lightweight virtual tabletop focused on combat.
 - [Loot Tavern](https://loottavern.com) — Curated magic items and loot tables.
 - [DonJon](https://donjon.bin.sh/) — Random generators for encounters, dungeons, treasure, and more.
+- [SAGALITH Encounter Calculator](https://www.sagalith.com/tools/dnd-encounter-calculator) — Free D&D 5e encounter calculator and random encounter generator for the 2014 and 2024 rules.
 
 ## 🌍 World Building
 
